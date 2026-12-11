@@ -1,8 +1,8 @@
 # Auto Flow
-Skrip PowerShell untuk: **copy → paste → Enter** prompt per baris, dengan jeda yang bisa diatur.
->Digunakan untuk mengirim banyak prompt ke **Google Flow** atau web lain secara otomatis
+PowerShell script to: **copy → paste → Enter** prompts per line, with adjustable intervals.
+>Used to automatically send multiple prompts to **Google Flow** or other websites
 
-## Struktur folder
+## Folder structure
 ```
 AutoFlow/
 ├── AutoFlow.ps1
@@ -10,42 +10,42 @@ AutoFlow/
 └── README.md
 ```
 
-## Format Prompt.txt
-Satu prompt per baris, tanpa baris kosong di antaranya:
+## Prompt.txt format
+One prompt per line, with no blank lines in between:
 ```
 Prompt: <isi prompt> | Negative Prompt: <isi negative prompt>
 ```
 
-Aturan penting:
-- Format `Prompt.txt` harus seperti di atas!, atau edit `AutoFlow.ps1` untuk menyesuaikan formatmu sendiri.
-- Setiap prompt harus berada dalam **satu baris**. Jika terpecah ke dua baris, akan dikirim sebagai dua prompt terpisah.
-- Baris kosong akan dilewati otomatis.
-- Simpan file dengan encoding **UTF-8**.
+Important rules:
+- The format of `Prompt.txt` must be as above!, or edit `AutoFlow.ps1` to customize your own format.
+- Each prompt must be on **one line**. If it is split into two lines, it will be sent as two separate prompts.
+- Blank lines will be skipped automatically.
+- Save the file with **UTF-8** encoding.
 
-## Cara penggunaan
-1. Taruh `AutoFlow.ps1` dan `Prompt.txt` dalam satu folder.
-2. Buka **CMD**, lalu masuk ke folder tersebut:
-   ```
-   cd C:\AutoFlow
-   ```
-3. Jalankan:
-   ```
-   powershell -ExecutionPolicy Bypass -File AutoFlow.ps1
-   ```
-4. Dalam hitungan mundur 5 detik, **klik kotak prompt di Google Flow**.
-5. Setelah itu biarkan berjalan. Jangan klik atau mengetik di jendela lain.
+## How to use
+1. Place `AutoFlow.ps1` and `Prompt.txt` in the same folder.
+2. Open CMD and navigate to that folder:
+```
+cd C:\AutoFlow
+```
+3. Run:
+```
+powershell -ExecutionPolicy Bypass -File AutoFlow.ps1
+```
+4. During the 5-second countdown, **click the prompt box in Google Flow**.
+5. Let it run. Do not click or type in any other windows.
 
-## Melanjutkan dari prompt tertentu
-Misalnya mulai dari prompt nomor 12:
+## Continuing from a specific prompt
+For example, starting from prompt number 12:
 ```
 powershell -ExecutionPolicy Bypass -File AutoFlow.ps1 -Start 12
 ```
 
-## Mengubah jeda antar prompt
-Buka `AutoFlow.ps1`, lalu ubah nilai pada bagian pengaturan:
+## Changing the delay between prompts
+Open `AutoFlow.ps1`, then change the values ​​in the settings section:
 ```powershell
 $delay = 7    # detik
 ```
 
-## Menghentikan skrip
-Tutup jendela CMD, atau pindah ke CMD dengan Alt+Tab lalu tekan `Ctrl+C`.
+## Stopping the script
+Close the CMD window, or switch to CMD with Alt+Tab and then press `Ctrl+C`.
