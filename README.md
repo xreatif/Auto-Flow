@@ -1,5 +1,6 @@
 # Auto Flow
-Skrip PowerShell kecil untuk mengirim banyak prompt ke **Google Flow** atau web lain secara otomatis: **salin → tempel → Enter**, satu prompt per baris, dengan jeda yang bisa diatur.
+Skrip PowerShell untuk: **copy → paste → Enter** prompt per baris, dengan jeda yang bisa diatur.
+>Digunakan untuk mengirim banyak prompt ke **Google Flow** atau web lain secara otomatis
 
 ## Struktur folder
 ```
@@ -34,17 +35,17 @@ Aturan penting:
 4. Dalam hitungan mundur 5 detik, **klik kotak prompt di Google Flow**.
 5. Setelah itu biarkan berjalan. Jangan klik atau mengetik di jendela lain.
 
-### Melanjutkan dari prompt tertentu
+## Melanjutkan dari prompt tertentu
 Misalnya mulai dari prompt nomor 12:
 ```
 powershell -ExecutionPolicy Bypass -File AutoFlow.ps1 -Start 12
 ```
 
-### Mengubah jeda antar prompt
+## Mengubah jeda antar prompt
 Buka `AutoFlow.ps1`, lalu ubah nilai pada bagian pengaturan:
 ```powershell
 $delay = 7    # detik
 ```
 
-### Menghentikan skrip
+## Menghentikan skrip
 Tutup jendela CMD, atau pindah ke CMD dengan Alt+Tab lalu tekan `Ctrl+C`.
