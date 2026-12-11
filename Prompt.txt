@@ -1,0 +1,1 @@
+Prompt: <isi prompt> | Negative Prompt: <isi negative prompt>
