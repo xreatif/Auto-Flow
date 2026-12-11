@@ -1,5 +1,5 @@
 # Auto Flow
-Skrip PowerShell kecil untuk mengirim banyak prompt ke **Google Flow** secara otomatis: **salin → tempel → Enter**, satu prompt per baris, dengan jeda yang bisa diatur.
+Skrip PowerShell kecil untuk mengirim banyak prompt ke **Google Flow** atau web lain secara otomatis: **salin → tempel → Enter**, satu prompt per baris, dengan jeda yang bisa diatur.
 
 ## Struktur folder
 ```
